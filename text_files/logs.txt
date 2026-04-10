@@ -1,0 +1,11 @@
+21|Wrong field count (expected 6, got 1)|# --- Discount boundary tests (valid) ---
+25|Wrong field count (expected 6, got 1)|# --- Malformed / edge-case lines (should go to errors.txt) ---
+26|Duplicate OrderID: ORD015|ORD015|Chen Wei|Duplicate OrderID|1|10.00|2024-03-10
+27|Invalid quantity (must be positive): -2|ORD018|NegQty Customer|USB Cable|-2|9.99|2024-03-10
+28|Invalid unit price (must be positive): -5.00|ORD019|NegPrice Customer|Promo Item|1|-5.00|2024-03-10
+29|Invalid quantity (not an integer): two|ORD020|BadQty Customer|Keyboard|two|49.99|2024-03-10
+30|Invalid unit price (not a number): USD9.99|ORD021|BadPrice Customer|Cable|1|USD9.99|2024-03-10
+31|Invalid date format: 2024/03/10|ORD022|BadDate Customer|Mouse|1|19.99|2024/03/10
+32|Empty field value|ORD023|EmptyField Customer||1|9.99|2024-03-10
+33|Wrong field count (expected 6, got 8)|ORD024|Too|Many|Fields|1|9.99|2024-03-10|EXTRA
+34|Wrong field count (expected 6, got 5)|ORD025|TooFewFields|Chair|1|199.99
